@@ -35,24 +35,3 @@ inquiry.addEventListener('submit', (event) => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
   document.querySelector('#result').textContent = 'Inquiry prepared. Check your downloads for the file.';
 });
-
-const hero = document.querySelector('.hero');
-const motion = matchMedia('(prefers-reduced-motion: reduce)');
-let lastSpark = 0;
-
-hero.addEventListener('pointermove', (event) => {
-  if (motion.matches || event.pointerType !== 'mouse' || event.timeStamp - lastSpark < 80) {
-    return;
-  }
-
-  lastSpark = event.timeStamp;
-  const bounds = hero.getBoundingClientRect();
-  const spark = document.createElement('span');
-  spark.className = 'pointer-spark';
-  spark.setAttribute('aria-hidden', 'true');
-  spark.style.left = (event.clientX - bounds.left) + 'px';
-  spark.style.top = (event.clientY - bounds.top) + 'px';
-  hero.append(spark);
-  spark.addEventListener('animationend', () => spark.remove(), { once: true });
-  setTimeout(() => spark.remove(), 700);
-});
