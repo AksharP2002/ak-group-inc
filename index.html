@@ -4,67 +4,175 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="AK Group Inc. focuses on international scrap metal trading. Inquire about copper, aluminum and ferrous scrap.">
+<meta name="theme-color" content="#141311">
+<meta property="og:title" content="AK Group Inc. | Global Scrap Metal Trading">
+<meta property="og:description" content="AK Group Inc. focuses on international scrap metal trading. Inquire about copper, aluminum and ferrous scrap.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aksharp2002.github.io/ak-group-inc/">
+<meta property="og:image" content="https://aksharp2002.github.io/ak-group-inc/assets/media/hero-poster-duo.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AK Group Inc. | Global Scrap Metal Trading">
+<meta name="twitter:description" content="AK Group Inc. focuses on international scrap metal trading. Inquire about copper, aluminum and ferrous scrap.">
+<meta name="twitter:image" content="https://aksharp2002.github.io/ak-group-inc/assets/media/hero-poster-duo.jpg">
 <title>AK Group Inc. | Global Scrap Metal Trading</title>
 <link rel="icon" type="image/webp" href="ak-group-logo.webp">
 <link rel="stylesheet" href="brand.css">
 <script defer src="quote.js"></script>
+<script defer src="assets/js/media.js"></script>
+<script defer src="assets/js/copper-cursor.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="#" aria-label="AK Group Inc. home"><span class="mark" aria-hidden="true"><img src="ak-group-logo.webp" alt="" width="477" height="293"><span class="mark-spark"></span></span><span class="wordmark">AK GROUP<span class="inc"> INC.</span><small>METAL TRADING</small></span></a>
-    <nav aria-label="Main navigation"><a href="#materials">Materials</a><a href="#process">How it works</a><a href="#booking">Meetings</a><a class="button" href="#quote">Request a quote</a></nav>
+    <a class="brand" href="#main" aria-label="AK Group Inc. home"><img src="ak-group-logo.webp" alt="" width="477" height="293"></a>
+    <nav aria-label="Main navigation">
+      <a href="#materials">Materials</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#booking">Meetings</a>
+      <a class="btn btn-copper" href="#quote">Request a quote</a>
+    </nav>
   </div>
 </header>
 <main id="main">
   <section class="hero">
-    <div class="metal-sparks" aria-hidden="true">
-      <span></span><span></span><span></span><span></span>
-      <span></span><span></span><span></span><span></span>
+    <div class="hero-media" aria-hidden="true">
+      <div class="hero-fallback"></div>
+      <img class="hero-poster" src="assets/media/hero-poster-duo.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+      <!-- Video source is attached only on a wide screen without reduced motion, so mobile and reduced-motion visits stay on the poster and a missing file cannot 404. -->
+      <video class="hero-video" muted autoplay loop playsinline preload="none" poster="assets/media/hero-poster-duo.jpg" data-src="assets/media/hero-loop-duo.mp4"></video>
+      <div class="hero-veil"></div>
     </div>
-    <div class="wrap">
-      <p class="eyebrow">INTERNATIONAL METAL TRADE</p>
-      <h1>Scrap metal trading<br> <em>across borders.</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow"><span class="tick tick-copper"></span><span class="tick tick-aluminum"></span> International metal trade</p>
+      <h1>Scrap metal trading<br><em>across borders.</em></h1>
       <p class="intro">Connect with AK Group Inc. to discuss copper, aluminum and ferrous scrap for your next shipment.</p>
-      <div class="actions"><a class="button" href="#quote">Request a quote</a><a class="button outline" href="#materials">Explore materials</a></div>
-    </div>
-  </section>
-  <section class="materials" id="materials">
-    <span id="products"></span>
-    <div class="wrap">
-      <p class="eyebrow">MATERIALS</p>
-      <h2>Scrap metal grades</h2>
-      <p class="lead">Tell us the grade and quantity you need so we can discuss availability and shipment terms.</p>
-      <div class="cards">
-        <article><img src="copper.webp" alt="Coiled copper wire scrap" width="600" height="400" loading="lazy"><div><h3>Copper scrap</h3><p>Inquire about bare bright wire, copper tubing and other copper grades.</p><a href="#quote" data-material="Copper scrap">Inquire about copper</a></div></article>
-        <article><img src="aluminum.webp" alt="Sorted aluminum extrusion offcuts" width="600" height="400" loading="lazy"><div><h3>Aluminum scrap</h3><p>Inquire about extrusion offcuts, aluminum sheet and mixed grades.</p><a href="#quote" data-material="Aluminum scrap">Inquire about aluminum</a></div></article>
-        <article><img src="steel.webp" alt="Sorted heavy steel scrap" width="600" height="400" loading="lazy"><div><h3>Ferrous scrap</h3><p>Inquire about heavy melting steel and other iron and steel grades.</p><a href="#quote" data-material="Ferrous scrap">Inquire about ferrous scrap</a></div></article>
+      <div class="actions">
+        <a class="btn btn-copper" href="#quote">Request a quote</a>
+        <a class="btn btn-ghost" href="#materials">Explore materials</a>
       </div>
     </div>
   </section>
+
+  <section class="materials" id="materials">
+    <span id="products"></span>
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick tick-copper"></span><span class="tick tick-aluminum"></span> Materials</p>
+      <h2>Scrap metal grades</h2>
+      <div class="section-rule" aria-hidden="true"></div>
+      <p class="lead">Tell us the grade and quantity you need so we can discuss availability and shipment terms.</p>
+      <div class="cards">
+        <article class="grade grade-copper">
+          <figure>
+            <img src="copper.webp" alt="Coiled copper wire scrap" width="600" height="400" decoding="async">
+            <span class="inset-frame" aria-hidden="true"></span>
+          </figure>
+          <div class="grade-body">
+            <h3>Copper scrap</h3>
+            <p>Inquire about bare bright wire, copper tubing and other copper grades.</p>
+            <a href="#quote" data-material="Copper scrap">Inquire about copper</a>
+          </div>
+        </article>
+        <article class="grade grade-aluminum">
+          <figure>
+            <img src="aluminum.webp" alt="Sorted aluminum extrusion offcuts" width="600" height="400" decoding="async">
+            <span class="inset-frame" aria-hidden="true"></span>
+          </figure>
+          <div class="grade-body">
+            <h3>Aluminum scrap</h3>
+            <p>Inquire about extrusion offcuts, aluminum sheet and mixed grades.</p>
+            <a href="#quote" data-material="Aluminum scrap">Inquire about aluminum</a>
+          </div>
+        </article>
+        <article class="grade grade-ferrous">
+          <figure>
+            <img src="steel.webp" alt="Sorted heavy steel scrap" width="600" height="400" decoding="async">
+            <span class="inset-frame" aria-hidden="true"></span>
+          </figure>
+          <div class="grade-body">
+            <h3>Ferrous scrap</h3>
+            <p>Inquire about heavy melting steel and other iron and steel grades.</p>
+            <a href="#quote" data-material="Ferrous scrap">Inquire about ferrous scrap</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="spark-band" aria-hidden="true">
+    <div class="spark-fallback"></div>
+    <video muted loop playsinline preload="none" data-src="assets/media/accent-sparks-duo.mp4"></video>
+  </div>
+
   <section class="process" id="process">
     <span id="trade"></span>
     <div class="wrap">
-      <p class="eyebrow">THE EXPORT PROCESS</p>
+      <p class="eyebrow"><span class="tick tick-copper"></span><span class="tick tick-aluminum"></span> The export process</p>
       <h2>From inquiry to shipment</h2>
+      <div class="section-rule" aria-hidden="true"></div>
       <ol>
-        <li><h3>Share your requirements</h3><p>Specify the material grade, tonnage, destination port and preferred delivery window.</p></li>
-        <li><h3>Review the trade terms</h3><p>Discuss availability, pricing, inspection needs and delivery terms for the shipment.</p></li>
-        <li><h3>Confirm shipment details</h3><p>Agree on the loading schedule and who will handle the documents required for the shipment.</p></li>
+        <li>
+          <span class="step-no" aria-hidden="true">01</span>
+          <h3>Share your requirements</h3>
+          <p>Specify the material grade, tonnage, destination port and preferred delivery window.</p>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">02</span>
+          <h3>Review the trade terms</h3>
+          <p>Discuss availability, pricing, inspection needs and delivery terms for the shipment.</p>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">03</span>
+          <h3>Confirm shipment details</h3>
+          <p>Agree on the loading schedule and who will handle the documents required for the shipment.</p>
+        </li>
       </ol>
     </div>
   </section>
+
   <section class="about" id="about">
-    <div class="wrap about-grid">
-      <img src="metals.webp" alt="Copper and aluminum billets" loading="lazy">
-      <div><h2>About AK Group Inc.</h2><p class="lead">We focus on sourcing and trading scrap metal internationally. Share the grade, volume and destination you need so we can review the requirements for your shipment.</p></div>
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick tick-copper"></span><span class="tick tick-aluminum"></span> About</p>
+      <h2>About AK Group Inc.</h2>
+      <div class="section-rule" aria-hidden="true"></div>
+      <p class="lead">We focus on sourcing and trading scrap metal internationally. Share the grade, volume and destination you need so we can review the requirements for your shipment.</p>
+      <div class="about-pair">
+        <figure class="plate plate-copper">
+          <div class="metal-fallback copper-brush" aria-hidden="true"></div>
+          <img src="assets/media/accent-copper.jpg" alt="A spool of copper wire resting on a brushed copper sheet" width="1600" height="1200" decoding="async">
+          <span class="inset-frame" aria-hidden="true"></span>
+          <figcaption>Copper</figcaption>
+        </figure>
+        <figure class="plate plate-aluminum">
+          <div class="metal-fallback aluminum-brush" aria-hidden="true"></div>
+          <img src="assets/media/accent-aluminum.jpg" alt="Stacked brushed aluminum ingots beside aluminum extrusion profiles" width="1600" height="1200" decoding="async">
+          <span class="inset-frame" aria-hidden="true"></span>
+          <figcaption>Aluminum</figcaption>
+        </figure>
+      </div>
+      <figure class="billets">
+        <img src="metals.webp" alt="Copper and aluminum billets" width="1200" height="800" decoding="async">
+        <span class="inset-frame" aria-hidden="true"></span>
+      </figure>
     </div>
   </section>
+
   <section class="quote" id="quote">
     <span id="contact"></span>
     <div class="wrap quote-grid">
-      <div><p class="eyebrow">TRADE INQUIRIES</p><h2>Prepare a quote request</h2><p class="lead">Prepare a quote inquiry in your email app or download a copy to share.</p><p><a href="tel:+16478617223">+1 647-861-7223</a><br><a href="mailto:patelaksharkumar.2002@yahoo.com">patelaksharkumar.2002@yahoo.com</a></p></div>
+      <div class="quote-copy">
+        <p class="eyebrow"><span class="tick tick-copper"></span><span class="tick tick-aluminum"></span> Trade inquiries</p>
+        <h2>Prepare a quote request</h2>
+        <div class="section-rule" aria-hidden="true"></div>
+        <p class="lead">Prepare a quote inquiry in your email app or download a copy to share.</p>
+        <p class="contact-lines">
+          <a href="tel:+16478617223">+1 647-861-7223</a>
+          <a href="mailto:patelaksharkumar.2002@yahoo.com">patelaksharkumar.2002@yahoo.com</a>
+        </p>
+      </div>
       <form id="inquiry">
         <div class="fields">
           <label>Company name<input name="company" autocomplete="organization" required maxlength="120"></label>
@@ -74,16 +182,31 @@
           <label class="wide">Destination country and port<input name="port" required maxlength="120"></label>
           <label class="wide">Grade, delivery window or other details <span>(optional)</span><textarea name="details" rows="3" maxlength="2000"></textarea></label>
         </div>
-        <div class="actions"><button class="button" type="submit" value="email">Prepare email inquiry</button><button class="button secondary" type="submit" value="download">Download inquiry</button></div>
+        <div class="actions">
+          <button class="btn btn-copper" type="submit" value="email">Prepare email inquiry</button>
+          <button class="btn btn-aluminum" type="submit" value="download">Download inquiry</button>
+        </div>
         <p class="status" role="status" id="result"></p>
       </form>
     </div>
   </section>
+
   <section class="meeting" id="booking">
-    <div class="wrap meeting-row"><div><h2>Request a meeting</h2><p>Discuss your sourcing or shipment requirements with AK Group Inc.</p></div>
-    <a class="button" href="mailto:patelaksharkumar.2002@yahoo.com?subject=AK%20Group%20Inc.%20Meeting%20Request">Request by email</a></div>
+    <div class="wrap meeting-row">
+      <div>
+        <h2>Request a meeting</h2>
+        <p>Discuss your sourcing or shipment requirements with AK Group Inc.</p>
+      </div>
+      <a class="btn btn-copper" href="mailto:patelaksharkumar.2002@yahoo.com?subject=AK%20Group%20Inc.%20Meeting%20Request">Request by email</a>
+    </div>
   </section>
 </main>
-<footer><div class="wrap bar"><span><strong>AK GROUP INC.</strong> · Global scrap metal trading</span><a href="#main">Back to top</a></div></footer>
+<footer class="site-footer">
+  <div class="wrap footer-bar">
+    <span><strong>AK Group Inc.</strong> · Global scrap metal trading</span>
+    <span class="footer-contact"><a href="tel:+16478617223">+1 647-861-7223</a> · <a href="mailto:patelaksharkumar.2002@yahoo.com">patelaksharkumar.2002@yahoo.com</a></span>
+    <a href="#main">Back to top</a>
+  </div>
+</footer>
 </body>
 </html>
